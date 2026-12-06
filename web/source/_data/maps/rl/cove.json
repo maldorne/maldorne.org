@@ -1,4 +1,4 @@
-{"format":"mapper/1","game":"rl-aeternum","area":"cove","name":"Cove","generated":"2026-12-05",
+{"format":"mapper/1","game":"rl-aeternum","area":"cove","name":"Cove","generated":"2026-12-06",
 "areas":[
 {"id":"cove/bosque-sombrio/rooms","name":"Bosque Sombrío de Cove","parent":"cove/selva/rooms"},
 {"id":"cove/camino-negro/rooms","name":"camino-negro","parent":"cove/selva/rooms"},
@@ -7,6 +7,7 @@
 {"id":"cove/mina/rooms","name":"mina","parent":"cove/selva/rooms"},
 {"id":"cove/orkmor/rooms","name":"Túneles de Orkmor","parent":""},
 {"id":"cove/selva/rooms","name":"Bosque de Cove","parent":""},
+{"id":"cove/senda/rooms","name":"senda","parent":"cove/selva/rooms"},
 {"id":"cove/torre-olvidada/rooms","name":"Torre Olvidada","parent":"cove/selva/rooms"},
 {"id":"guilds/paladins/cuevas/cueva-cove/rooms","name":"Cueva Negra","parent":""}
 ],
@@ -434,7 +435,7 @@
 {"id":"cove/selva/rooms/tienda-berta","name":"La tienda de Berta","area":"cove/selva/rooms","x":-153,"y":-36,"z":0,"zone":"e2945419","exits":[{"dir":"west","to":"cove/selva/rooms/y37-x61"}]},
 {"id":"cove/selva/rooms/y11-x51","name":"Bosque de Cove","area":"cove/selva/rooms","x":-159,"y":-23,"z":0,"zone":"e2945419","exits":[{"dir":"east","to":"cove/selva/rooms/y11-x53"},{"dir":"south","to":"cove/selva/rooms/y13-x51"},{"dir":"southeast","to":"cove/selva/rooms/y13-x53"},{"dir":"up","to":"cove/copas/rooms/y11-x51"}]},
 {"id":"cove/selva/rooms/y11-x53","name":"Bosque de Cove","area":"cove/selva/rooms","x":-158,"y":-23,"z":0,"zone":"e2945419","exits":[{"dir":"east","to":"cove/selva/rooms/y11-x55"},{"dir":"up","to":"cove/copas/rooms/y11-x53"},{"dir":"west","to":"cove/selva/rooms/y11-x51"}]},
-{"id":"cove/selva/rooms/y11-x55","name":"Bosque de Cove","area":"cove/selva/rooms","x":-157,"y":-23,"z":0,"zone":"e2945419","exits":[{"dir":"east","to":"cove/selva/rooms/y11-x57"},{"dir":"up","to":"cove/copas/rooms/y11-x55"},{"dir":"west","to":"cove/selva/rooms/y11-x53"}]},
+{"id":"cove/selva/rooms/y11-x55","name":"Bosque de Cove","area":"cove/selva/rooms","x":-157,"y":-23,"z":0,"zone":"e2945419","exits":[{"dir":"east","to":"cove/selva/rooms/y11-x57"},{"dir":"north","to":"cove/senda/rooms/senda-cove-24"},{"dir":"up","to":"cove/copas/rooms/y11-x55"},{"dir":"west","to":"cove/selva/rooms/y11-x53"}]},
 {"id":"cove/selva/rooms/y11-x57","name":"Bosque de Cove","area":"cove/selva/rooms","x":-156,"y":-23,"z":0,"zone":"e2945419","exits":[{"dir":"east","to":"cove/selva/rooms/y11-x59"},{"dir":"up","to":"cove/copas/rooms/y11-x57"},{"dir":"west","to":"cove/selva/rooms/y11-x55"}]},
 {"id":"cove/selva/rooms/y11-x59","name":"Bosque de Cove","area":"cove/selva/rooms","x":-155,"y":-23,"z":0,"zone":"e2945419","exits":[{"dir":"east","to":"cove/selva/rooms/y11-x61"},{"dir":"up","to":"cove/copas/rooms/y11-x59"},{"dir":"west","to":"cove/selva/rooms/y11-x57"}]},
 {"id":"cove/selva/rooms/y11-x61","name":"Bosque de Cove","area":"cove/selva/rooms","x":-154,"y":-23,"z":0,"zone":"e2945419","exits":[{"dir":"east","to":"cove/selva/rooms/y11-x63"},{"dir":"up","to":"cove/copas/rooms/y11-x61"},{"dir":"west","to":"cove/selva/rooms/y11-x59"}]},
@@ -537,6 +538,30 @@
 {"id":"cove/selva/rooms/y59-x65","name":"Bosque de Cove","area":"cove/selva/rooms","x":-152,"y":-47,"z":0,"zone":"e2945419","exits":[{"dir":"north","to":"cove/selva/rooms/y57-x65"},{"dir":"up","to":"cove/copas/rooms/y59-x65"},{"dir":"west","to":"cove/selva/rooms/y59-x63"}]},
 {"id":"cove/selva/rooms/y61-x61","name":"Bosque de Cove","area":"cove/selva/rooms","x":-154,"y":-48,"z":0,"zone":"e2945419","exits":[{"dir":"northeast","to":"cove/selva/rooms/y59-x63"},{"dir":"northwest","to":"cove/selva/rooms/y59-x59"},{"dir":"south","to":"cove/selva/rooms/y63-x61"},{"dir":"up","to":"cove/copas/rooms/y61-x61"}]},
 {"id":"cove/selva/rooms/y63-x61","name":"Bosque de Cove","area":"cove/selva/rooms","x":-154,"y":-49,"z":0,"zone":"e2945419","exits":[{"dir":"north","to":"cove/selva/rooms/y61-x61"},{"dir":"south","to":"cove/camino-negro/rooms/camino-1"},{"dir":"up","to":"cove/copas/rooms/y63-x61"}]},
+{"id":"cove/senda/rooms/senda-cove-01","name":"Senda hacia Cove","area":"cove/senda/rooms","x":-180,"y":-25,"z":0,"zone":"99e4f0a4","exits":[{"dir":"northeast","to":"cove/senda/rooms/senda-cove-02"}]},
+{"id":"cove/senda/rooms/senda-cove-02","name":"Senda hacia Cove","area":"cove/senda/rooms","x":-179,"y":-24,"z":0,"zone":"99e4f0a4","exits":[{"dir":"east","to":"cove/senda/rooms/senda-cove-03"},{"dir":"southwest","to":"cove/senda/rooms/senda-cove-01"}]},
+{"id":"cove/senda/rooms/senda-cove-03","name":"Senda hacia Cove","area":"cove/senda/rooms","x":-178,"y":-24,"z":0,"zone":"99e4f0a4","exits":[{"dir":"east","to":"cove/senda/rooms/senda-cove-04"},{"dir":"west","to":"cove/senda/rooms/senda-cove-02"}]},
+{"id":"cove/senda/rooms/senda-cove-04","name":"Senda hacia Cove","area":"cove/senda/rooms","x":-177,"y":-24,"z":0,"zone":"99e4f0a4","exits":[{"dir":"northeast","to":"cove/senda/rooms/senda-cove-05"},{"dir":"west","to":"cove/senda/rooms/senda-cove-03"}]},
+{"id":"cove/senda/rooms/senda-cove-05","name":"Senda hacia Cove","area":"cove/senda/rooms","x":-176,"y":-23,"z":0,"zone":"99e4f0a4","exits":[{"dir":"east","to":"cove/senda/rooms/senda-cove-06"},{"dir":"southwest","to":"cove/senda/rooms/senda-cove-04"}]},
+{"id":"cove/senda/rooms/senda-cove-06","name":"Senda hacia Cove","area":"cove/senda/rooms","x":-175,"y":-23,"z":0,"zone":"99e4f0a4","exits":[{"dir":"southeast","to":"cove/senda/rooms/senda-cove-07"},{"dir":"west","to":"cove/senda/rooms/senda-cove-05"}]},
+{"id":"cove/senda/rooms/senda-cove-07","name":"Senda hacia Cove","area":"cove/senda/rooms","x":-174,"y":-24,"z":0,"zone":"99e4f0a4","exits":[{"dir":"northwest","to":"cove/senda/rooms/senda-cove-06"},{"dir":"southeast","to":"cove/senda/rooms/senda-cove-08"}]},
+{"id":"cove/senda/rooms/senda-cove-08","name":"Senda hacia Cove","area":"cove/senda/rooms","x":-173,"y":-25,"z":0,"zone":"99e4f0a4","exits":[{"dir":"east","to":"cove/senda/rooms/senda-cove-09"},{"dir":"northwest","to":"cove/senda/rooms/senda-cove-07"}]},
+{"id":"cove/senda/rooms/senda-cove-09","name":"Senda hacia Cove","area":"cove/senda/rooms","x":-172,"y":-25,"z":0,"zone":"99e4f0a4","exits":[{"dir":"southeast","to":"cove/senda/rooms/senda-cove-10"},{"dir":"west","to":"cove/senda/rooms/senda-cove-08"}]},
+{"id":"cove/senda/rooms/senda-cove-10","name":"Senda hacia Cove","area":"cove/senda/rooms","x":-171,"y":-26,"z":0,"zone":"99e4f0a4","exits":[{"dir":"east","to":"cove/senda/rooms/senda-cove-11"},{"dir":"northwest","to":"cove/senda/rooms/senda-cove-09"}]},
+{"id":"cove/senda/rooms/senda-cove-11","name":"Senda hacia Cove","area":"cove/senda/rooms","x":-170,"y":-26,"z":0,"zone":"99e4f0a4","exits":[{"dir":"east","to":"cove/senda/rooms/senda-cove-12"},{"dir":"west","to":"cove/senda/rooms/senda-cove-10"}]},
+{"id":"cove/senda/rooms/senda-cove-12","name":"Senda hacia Cove","area":"cove/senda/rooms","x":-169,"y":-26,"z":0,"zone":"99e4f0a4","exits":[{"dir":"northeast","to":"cove/senda/rooms/senda-cove-13"},{"dir":"west","to":"cove/senda/rooms/senda-cove-11"}]},
+{"id":"cove/senda/rooms/senda-cove-13","name":"Senda hacia Cove","area":"cove/senda/rooms","x":-168,"y":-25,"z":0,"zone":"99e4f0a4","exits":[{"dir":"east","to":"cove/senda/rooms/senda-cove-14"},{"dir":"southwest","to":"cove/senda/rooms/senda-cove-12"}]},
+{"id":"cove/senda/rooms/senda-cove-14","name":"Senda hacia Cove","area":"cove/senda/rooms","x":-167,"y":-25,"z":0,"zone":"99e4f0a4","exits":[{"dir":"northeast","to":"cove/senda/rooms/senda-cove-15"},{"dir":"west","to":"cove/senda/rooms/senda-cove-13"}]},
+{"id":"cove/senda/rooms/senda-cove-15","name":"Senda hacia Cove","area":"cove/senda/rooms","x":-166,"y":-24,"z":0,"zone":"99e4f0a4","exits":[{"dir":"east","to":"cove/senda/rooms/senda-cove-16"},{"dir":"southwest","to":"cove/senda/rooms/senda-cove-14"}]},
+{"id":"cove/senda/rooms/senda-cove-16","name":"Senda hacia Cove","area":"cove/senda/rooms","x":-165,"y":-24,"z":0,"zone":"99e4f0a4","exits":[{"dir":"northeast","to":"cove/senda/rooms/senda-cove-17"},{"dir":"west","to":"cove/senda/rooms/senda-cove-15"}]},
+{"id":"cove/senda/rooms/senda-cove-17","name":"Senda de la selva de Cove","area":"cove/senda/rooms","x":-164,"y":-23,"z":0,"zone":"99e4f0a4","exits":[{"dir":"east","to":"cove/senda/rooms/senda-cove-18"},{"dir":"southwest","to":"cove/senda/rooms/senda-cove-16"}]},
+{"id":"cove/senda/rooms/senda-cove-18","name":"Senda de la selva de Cove","area":"cove/senda/rooms","x":-163,"y":-23,"z":0,"zone":"99e4f0a4","exits":[{"dir":"northeast","to":"cove/senda/rooms/senda-cove-19"},{"dir":"west","to":"cove/senda/rooms/senda-cove-17"}]},
+{"id":"cove/senda/rooms/senda-cove-19","name":"Senda de la selva de Cove","area":"cove/senda/rooms","x":-162,"y":-22,"z":0,"zone":"99e4f0a4","exits":[{"dir":"east","to":"cove/senda/rooms/senda-cove-20"},{"dir":"southwest","to":"cove/senda/rooms/senda-cove-18"}]},
+{"id":"cove/senda/rooms/senda-cove-20","name":"Senda de la selva de Cove","area":"cove/senda/rooms","x":-161,"y":-22,"z":0,"zone":"99e4f0a4","exits":[{"dir":"east","to":"cove/senda/rooms/senda-cove-21"},{"dir":"west","to":"cove/senda/rooms/senda-cove-19"}]},
+{"id":"cove/senda/rooms/senda-cove-21","name":"Senda de la selva de Cove","area":"cove/senda/rooms","x":-160,"y":-22,"z":0,"zone":"99e4f0a4","exits":[{"dir":"east","to":"cove/senda/rooms/senda-cove-22"},{"dir":"west","to":"cove/senda/rooms/senda-cove-20"}]},
+{"id":"cove/senda/rooms/senda-cove-22","name":"Senda de la selva de Cove","area":"cove/senda/rooms","x":-159,"y":-22,"z":0,"zone":"99e4f0a4","exits":[{"dir":"east","to":"cove/senda/rooms/senda-cove-23"},{"dir":"west","to":"cove/senda/rooms/senda-cove-21"}]},
+{"id":"cove/senda/rooms/senda-cove-23","name":"Senda de la selva de Cove","area":"cove/senda/rooms","x":-158,"y":-22,"z":0,"zone":"99e4f0a4","exits":[{"dir":"east","to":"cove/senda/rooms/senda-cove-24"},{"dir":"west","to":"cove/senda/rooms/senda-cove-22"}]},
+{"id":"cove/senda/rooms/senda-cove-24","name":"Senda de la selva de Cove","area":"cove/senda/rooms","x":-157,"y":-22,"z":0,"zone":"99e4f0a4","exits":[{"dir":"south","to":"cove/selva/rooms/y11-x55"},{"dir":"west","to":"cove/senda/rooms/senda-cove-23"}]},
 {"id":"cove/torre-olvidada/rooms/torre-01","name":"Torre Olvidada: Entrada","area":"cove/torre-olvidada/rooms","x":-153,"y":-60,"z":1,"zone":"4ab0e70a","exits":[{"dir":"down","to":"cove/catacumbas/rooms/catacumbas-01"},{"dir":"southeast","to":"cove/bosque-sombrio/rooms/bosque-63"},{"dir":"up","to":"cove/torre-olvidada/rooms/torre-02"}]},
 {"id":"cove/torre-olvidada/rooms/torre-02","name":"Torre Olvidada: Pasillos","area":"cove/torre-olvidada/rooms","x":-153,"y":-60,"z":2,"zone":"4ab0e70a","exits":[{"dir":"down","to":"cove/torre-olvidada/rooms/torre-01"},{"dir":"up","to":"cove/torre-olvidada/rooms/torre-03"}]},
 {"id":"cove/torre-olvidada/rooms/torre-03","name":"Torre Olvidada: Pasillos","area":"cove/torre-olvidada/rooms","x":-153,"y":-60,"z":3,"zone":"4ab0e70a","exits":[{"dir":"down","to":"cove/torre-olvidada/rooms/torre-02"},{"dir":"up","to":"cove/torre-olvidada/rooms/torre-04"}]},
@@ -580,5 +605,5 @@
 {"id":"guilds/paladins/cuevas/cueva-cove/rooms/cueva-25","name":"Cueva Negra","area":"guilds/paladins/cuevas/cueva-cove/rooms","x":-157,"y":-31,"z":-1,"zone":"a081b24c","exits":[{"dir":"southwest","to":"guilds/paladins/cuevas/cueva-cove/rooms/cueva-18"}]}
 ],
 "external":[
-{"from":"cove/selva/rooms/y11-x55","dir":"north","area":"cove/senda/rooms","kind":"area","label":"Bosque de Cove","to":"senda-cove-24"}
+{"from":"cove/senda/rooms/senda-cove-01","dir":"west","area":"urlom/camino/rooms","kind":"area","label":"Urlom","to":"camino-urlom-089"}
 ]}
