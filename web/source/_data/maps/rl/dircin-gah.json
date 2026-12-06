@@ -1,4 +1,4 @@
-{"format":"mapper/1","game":"rl-aeternum","area":"dircin-gah","name":"Dircin'Gah","generated":"2026-11-12",
+{"format":"mapper/1","game":"rl-aeternum","area":"dircin-gah","name":"Dircin'Gah","generated":"2026-11-22",
 "areas":[
 {"id":"golthur-orod/cantera/rooms","name":"Cantera de Piedra","parent":"golthur-orod/dircin-gah/rooms"},
 {"id":"golthur-orod/dircin-gah/rooms","name":"Dircin'Gah","parent":""},
@@ -240,5 +240,5 @@
 {"id":"golthur-orod/garrapato/rooms/garrapato-67","name":"Túneles de los Garrapatos","area":"golthur-orod/garrapato/rooms","x":25,"y":358,"z":1,"zone":"","exits":[{"dir":"northeast","to":"golthur-orod/garrapato/rooms/garrapato-61"},{"dir":"west","to":"golthur-orod/garrapato/rooms/garrapato-66"}]}
 ],
 "external":[
-{"from":"golthur-orod/empalizada/rooms/empalizada-59","dir":"south","area":"golthur-orod/valle/rooms","kind":"area","label":"Valle de la Desolación","to":"valle-000"}
+{"from":"golthur-orod/empalizada/rooms/empalizada-59","dir":"south","area":"golthur-orod/valle/rooms","kind":"area","label":"Aleb-Sul","to":"valle-000"}
 ]}

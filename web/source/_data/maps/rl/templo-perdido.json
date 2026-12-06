@@ -1,4 +1,4 @@
-{"format":"mapper/1","game":"rl-aeternum","area":"templo-perdido","name":"Templo Perdido","generated":"2026-11-12",
+{"format":"mapper/1","game":"rl-aeternum","area":"templo-perdido","name":"Templo Perdido","generated":"2026-12-05",
 "areas":[
 {"id":"golthur-orod/templo-perdido/rooms","name":"Templo Perdido","parent":""}
 ],
@@ -11,5 +11,5 @@
 {"id":"golthur-orod/templo-perdido/rooms/templo-03","name":"Templo Perdido en el bosque","area":"golthur-orod/templo-perdido/rooms","x":54,"y":312,"z":0,"zone":"0209f714","exits":[{"dir":"north","to":"golthur-orod/templo-perdido/rooms/templo-01"},{"dir":"northeast","to":"golthur-orod/templo-perdido/rooms/templo"}]}
 ],
 "external":[
-{"from":"golthur-orod/templo-perdido/rooms/templo","dir":"east","area":"golthur-orod/bosque/rooms","kind":"area","label":"Bosque de Golthur","to":"b-189"}
+{"from":"golthur-orod/templo-perdido/rooms/templo","dir":"east","area":"golthur-orod/bosque/rooms","kind":"area","label":"Golthur-Orod","to":"b-189"}
 ]}

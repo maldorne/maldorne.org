@@ -1,4 +1,4 @@
-{"format":"mapper/1","game":"rl-aeternum","area":"thorwind","name":"Thorwind","generated":"2026-11-12",
+{"format":"mapper/1","game":"rl-aeternum","area":"thorwind","name":"Thorwind","generated":"2026-12-05",
 "areas":[
 {"id":"naggrung/minas-thorwind/ghetto/rooms","name":"Ghetto de Thorwind","parent":""}
 ],
@@ -32,5 +32,5 @@
 {"id":"naggrung/minas-thorwind/ghetto/rooms/tienda","name":"Tienda de Firgel Thorwind","area":"naggrung/minas-thorwind/ghetto/rooms","x":321,"y":-147,"z":-2,"zone":"9bdf68d7","exits":[{"dir":"south","to":"naggrung/minas-thorwind/ghetto/rooms/l-77"}]}
 ],
 "external":[
-{"from":"naggrung/minas-thorwind/ghetto/rooms/l-59","dir":"south","area":"naggrung/minas-thorwind/rooms","kind":"area","label":"Minas de Thorwind","to":"l-58"}
+{"from":"naggrung/minas-thorwind/ghetto/rooms/l-59","dir":"south","area":"naggrung/minas-thorwind/rooms","kind":"area","label":"Naggrung","to":"l-58"}
 ]}

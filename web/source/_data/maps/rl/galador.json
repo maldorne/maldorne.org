@@ -1,4 +1,4 @@
-{"format":"mapper/1","game":"rl-aeternum","area":"galador","name":"Galador","generated":"2026-11-12",
+{"format":"mapper/1","game":"rl-aeternum","area":"galador","name":"Galador","generated":"2026-12-05",
 "areas":[
 {"id":"galador/biblioteca/rooms","name":"Gran Biblioteca de Galador","parent":"galador/castillo/rooms"},
 {"id":"galador/castillo/rooms","name":"Castillo de Galador","parent":""},
@@ -320,5 +320,5 @@
 ],
 "external":[
 {"from":"galador/poblado/rooms/poblado-01","dir":"west","area":"quivira/camino-galador/rooms","kind":"area","label":"Quivira","to":"camino-galador-31"},
-{"from":"galador/tunel/rooms/tunel-68","dir":"east","area":"golthur-orod/grieta/rooms","kind":"area","label":"La Grieta","to":"sendero-19"}
+{"from":"galador/tunel/rooms/tunel-68","dir":"east","area":"golthur-orod/grieta/rooms","kind":"area","label":"Golthur-Orod","to":"sendero-19"}
 ]}

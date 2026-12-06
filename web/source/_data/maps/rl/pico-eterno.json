@@ -1,4 +1,4 @@
-{"format":"mapper/1","game":"rl-aeternum","area":"pico-eterno","name":"Pico Eterno","generated":"2026-11-12",
+{"format":"mapper/1","game":"rl-aeternum","area":"pico-eterno","name":"Pico Eterno","generated":"2026-12-05",
 "areas":[
 {"id":"pico-eterno/base/rooms","name":"Pico Eterno","parent":""},
 {"id":"pico-eterno/crater/rooms","name":"Cráter de Pico Eterno","parent":""},

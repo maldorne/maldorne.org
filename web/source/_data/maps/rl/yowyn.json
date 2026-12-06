@@ -1,4 +1,4 @@
-{"format":"mapper/1","game":"rl-aeternum","area":"yowyn","name":"Yowyn","generated":"2026-11-12",
+{"format":"mapper/1","game":"rl-aeternum","area":"yowyn","name":"Yowyn","generated":"2026-12-05",
 "areas":[
 {"id":"naggrung/yowyn/rooms","name":"Yowyn","parent":""}
 ],
@@ -57,6 +57,6 @@
 {"id":"naggrung/yowyn/rooms/sala-yowyn","name":"Sala de Yowyn","area":"naggrung/yowyn/rooms","x":287,"y":-131,"z":2,"zone":"54ec62c3","exits":[{"dir":"south","to":"naggrung/yowyn/rooms/pt-1"}]}
 ],
 "external":[
-{"from":"naggrung/yowyn/rooms/bac-9","dir":"south","area":"naggrung/acantilados/rooms","kind":"area","label":"Acantilados del Trueno","to":"ac-22"},
-{"from":"naggrung/yowyn/rooms/camino-1","dir":"southwest","area":"naggrung/acantilados/rooms","kind":"area","label":"Acantilados del Trueno","to":"ac-15"}
+{"from":"naggrung/yowyn/rooms/bac-9","dir":"south","area":"naggrung/acantilados/rooms","kind":"area","label":"Naggrung","to":"ac-22"},
+{"from":"naggrung/yowyn/rooms/camino-1","dir":"southwest","area":"naggrung/acantilados/rooms","kind":"area","label":"Naggrung","to":"ac-15"}
 ]}

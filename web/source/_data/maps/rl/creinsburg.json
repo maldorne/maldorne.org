@@ -1,4 +1,4 @@
-{"format":"mapper/1","game":"rl-aeternum","area":"creinsburg","name":"Creinsburg","generated":"2026-11-12",
+{"format":"mapper/1","game":"rl-aeternum","area":"creinsburg","name":"Creinsburg","generated":"2026-12-05",
 "areas":[
 {"id":"naggrung/creinsburg/rooms","name":"Creinsburg","parent":""}
 ],
@@ -193,6 +193,6 @@
 {"id":"naggrung/creinsburg/rooms/z1913","name":"Barracones de Creinsburg","area":"naggrung/creinsburg/rooms","x":247,"y":-175,"z":0,"zone":"c5a9f48d","exits":[{"dir":"east","to":"naggrung/creinsburg/rooms/z1912"},{"dir":"south","to":"naggrung/creinsburg/rooms/z1813"}]}
 ],
 "external":[
-{"from":"naggrung/creinsburg/rooms/r0900","dir":"east","area":"naggrung/sierras/rooms","kind":"area","label":"Sierras de Creinsburg","to":"c0731"},
-{"from":"naggrung/creinsburg/rooms/r1604","dir":"north","area":"naggrung/sierras/rooms","kind":"area","label":"Sierras de Creinsburg","to":"k1335"}
+{"from":"naggrung/creinsburg/rooms/r0900","dir":"east","area":"naggrung/sierras/rooms","kind":"area","label":"Naggrung","to":"c0731"},
+{"from":"naggrung/creinsburg/rooms/r1604","dir":"north","area":"naggrung/sierras/rooms","kind":"area","label":"Naggrung","to":"k1335"}
 ]}

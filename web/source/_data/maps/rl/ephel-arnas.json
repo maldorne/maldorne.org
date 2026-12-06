@@ -1,4 +1,4 @@
-{"format":"mapper/1","game":"rl-aeternum","area":"ephel-arnas","name":"Ephel-Arnas","generated":"2026-11-21",
+{"format":"mapper/1","game":"rl-aeternum","area":"ephel-arnas","name":"Ephel-Arnas","generated":"2026-12-05",
 "areas":[
 {"id":"ephel-arnas/bajada/rooms","name":"Ephel-Arnas","parent":""},
 {"id":"ephel-arnas/bosque-terek/norte/rooms","name":"Bosque de Terek","parent":""},

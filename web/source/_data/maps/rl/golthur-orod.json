@@ -1,4 +1,4 @@
-{"format":"mapper/1","game":"rl-aeternum","area":"golthur-orod","name":"Golthur-Orod","generated":"2026-11-12",
+{"format":"mapper/1","game":"rl-aeternum","area":"golthur-orod","name":"Golthur-Orod","generated":"2026-12-05",
 "areas":[
 {"id":"golthur-orod/bosque/rooms","name":"Bosque de Golthur","parent":""},
 {"id":"golthur-orod/camino/rooms","name":"Camino a Golthur-Orod","parent":""},
@@ -965,6 +965,6 @@
 {"from":"golthur-orod/camino/rooms/camino-golthur-00","dir":"south","area":"celiath/cercanias/rooms","kind":"area","label":"Celiath","to":"ladera-15"},
 {"from":"golthur-orod/camino/rooms/camino-golthur-50","dir":"east","area":"manthor/camino/rooms","kind":"area","label":"Manthor","to":"camino-34"},
 {"from":"golthur-orod/grieta/rooms/sendero-19","dir":"west","area":"galador/tunel/rooms","kind":"area","label":"Galador","to":"tunel-68"},
-{"from":"golthur-orod/nivel-1/rooms/entrada-norte","dir":"north","area":"golthur-orod/estepa/rooms","kind":"area","label":"Estepa de Aleb-Sul","to":"sendero-3017"},
-{"from":"golthur-orod/subnivel-2/rio/rooms/rio-59","dir":"up","area":"golthur-orod/estepa/rooms","kind":"area","label":"Estepa de Aleb-Sul","to":"lago-0719"}
+{"from":"golthur-orod/nivel-1/rooms/entrada-norte","dir":"north","area":"golthur-orod/estepa/rooms","kind":"area","label":"Aleb-Sul","to":"sendero-3017"},
+{"from":"golthur-orod/subnivel-2/rio/rooms/rio-59","dir":"up","area":"golthur-orod/estepa/rooms","kind":"area","label":"Aleb-Sul","to":"lago-0719"}
 ]}

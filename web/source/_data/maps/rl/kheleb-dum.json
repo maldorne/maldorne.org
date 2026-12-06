@@ -1,4 +1,4 @@
-{"format":"mapper/1","game":"rl-aeternum","area":"kheleb-dum","name":"Kheleb-Dum","generated":"2026-11-21",
+{"format":"mapper/1","game":"rl-aeternum","area":"kheleb-dum","name":"Kheleb-Dum","generated":"2026-12-05",
 "areas":[
 {"id":"kattak/camino-kheleb-dum/rooms","name":"Camino de Kheleb-Dum","parent":"kattak/ciudad/rooms"},
 {"id":"kheleb-dum/acceso/rooms","name":"acceso","parent":"kheleb-dum/nivel-a/rooms"},

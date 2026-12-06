@@ -1,4 +1,4 @@
-{"format":"mapper/1","game":"rl-aeternum","area":"keel","name":"Keel","generated":"2026-11-12",
+{"format":"mapper/1","game":"rl-aeternum","area":"keel","name":"Keel","generated":"2026-12-05",
 "areas":[
 {"id":"naggrung/keel/cavernas/rooms","name":"cavernas","parent":"naggrung/keel/exterior/rooms"},
 {"id":"naggrung/keel/exterior/rooms","name":"Keel","parent":""},
@@ -291,5 +291,5 @@
 {"id":"naggrung/keel/wall/rooms/puerta","name":"Puertas de Keel","area":"naggrung/keel/wall/rooms","x":292,"y":-184,"z":0,"zone":"0d6cd234","exits":[{"dir":"east","to":"naggrung/keel/exterior/rooms/calles1"},{"dir":"northwest","to":"naggrung/keel/wall/rooms/mure12"},{"dir":"southwest","to":"naggrung/keel/wall/rooms/mure14"}]}
 ],
 "external":[
-{"from":"naggrung/keel/wall/rooms/puerta","dir":"west","area":"naggrung/bhenin/rooms","kind":"area","label":"Ruinas de Bhenin","to":"bh-44"}
+{"from":"naggrung/keel/wall/rooms/puerta","dir":"west","area":"naggrung/bhenin/rooms","kind":"area","label":"Naggrung","to":"bh-44"}
 ]}

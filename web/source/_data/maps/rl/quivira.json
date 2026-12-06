@@ -1,4 +1,4 @@
-{"format":"mapper/1","game":"rl-aeternum","area":"quivira","name":"Quivira","generated":"2026-11-12",
+{"format":"mapper/1","game":"rl-aeternum","area":"quivira","name":"Quivira","generated":"2026-12-05",
 "areas":[
 {"id":"quivira/biblioteca/rooms","name":"Biblioteca Sagrada de Quivira","parent":""},
 {"id":"quivira/camino-galador/rooms","name":"Camino de Galador","parent":""},
@@ -682,5 +682,6 @@
 {"from":"quivira/camino-galador/rooms/camino-galador-00","dir":"west","area":"ephel-arnas/glaciar/rooms","kind":"area","label":"Ephel-Arnas","to":"glaciar-46"},
 {"from":"quivira/camino-galador/rooms/camino-galador-31","dir":"east","area":"galador/poblado/rooms","kind":"area","label":"Galador","to":"poblado-01"},
 {"from":"quivira/cementerio/rooms/camino-00","dir":"north","area":"ephel-arnas/glaciar/rooms","kind":"area","label":"Ephel-Arnas","to":"glaciar-56"},
-{"from":"quivira/gruta/rooms/gruta-00","dir":"up","area":"ephel-arnas/bajada/rooms","kind":"area","label":"Ephel-Arnas","to":"bajada-024"}
+{"from":"quivira/gruta/rooms/gruta-00","dir":"up","area":"ephel-arnas/bajada/rooms","kind":"area","label":"Ephel-Arnas","to":"bajada-024"},
+{"from":"quivira/valle/rooms/valle-087","dir":"south","area":"istgrim/acceso/rooms","kind":"area","label":"Istgrim","to":"acceso-01"}
 ]}

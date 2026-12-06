@@ -1,4 +1,4 @@
-{"format":"mapper/1","game":"rl-aeternum","area":"celiath","name":"Celiath","generated":"2026-11-21",
+{"format":"mapper/1","game":"rl-aeternum","area":"celiath","name":"Celiath","generated":"2026-12-05",
 "areas":[
 {"id":"celiath/camino/rooms","name":"camino","parent":"dendara/calles/rooms"},
 {"id":"celiath/carcel/rooms","name":"carcel","parent":"celiath/ciudad/baja/rooms"},

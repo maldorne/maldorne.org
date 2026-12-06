@@ -1,4 +1,4 @@
-{"format":"mapper/1","game":"rl-aeternum","area":"manthor","name":"Manthor","generated":"2026-11-21",
+{"format":"mapper/1","game":"rl-aeternum","area":"manthor","name":"Manthor","generated":"2026-12-05",
 "areas":[
 {"id":"manthor/camino/rooms","name":"Camino a Manthor","parent":"manthor/ciudad/rooms"},
 {"id":"manthor/caverna/rooms","name":"caverna","parent":"manthor/ciudad/rooms"},

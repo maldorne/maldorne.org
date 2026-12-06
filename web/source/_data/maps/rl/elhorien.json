@@ -1,4 +1,4 @@
-{"format":"mapper/1","game":"rl-aeternum","area":"elhorien","name":"Elhorien","generated":"2026-11-21",
+{"format":"mapper/1","game":"rl-aeternum","area":"elhorien","name":"Elhorien","generated":"2026-12-05",
 "areas":[
 {"id":"elhorien/bosque-central/rooms","name":"bosque-central","parent":"elhorien/poblado/rooms"},
 {"id":"elhorien/bosque/rooms","name":"bosque","parent":"elhorien/poblado/rooms"},

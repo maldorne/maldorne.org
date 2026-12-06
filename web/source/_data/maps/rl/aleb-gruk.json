@@ -1,4 +1,4 @@
-{"format":"mapper/1","game":"rl-aeternum","area":"aleb-gruk","name":"Aleb-Gruk","generated":"2026-11-12",
+{"format":"mapper/1","game":"rl-aeternum","area":"aleb-gruk","name":"Aleb-Gruk","generated":"2026-12-05",
 "areas":[
 {"id":"golthur-orod/ciudad-goblins/rooms","name":"Aleb-Gruk","parent":""}
 ],
@@ -62,10 +62,10 @@
 {"id":"golthur-orod/ciudad-goblins/rooms/tienda-empenos","name":"Aleb-Gruk - Tienda de Empeños","area":"golthur-orod/ciudad-goblins/rooms","x":90,"y":351,"z":0,"zone":"","exits":[{"dir":"north","to":"golthur-orod/ciudad-goblins/rooms/calle-0536"}]}
 ],
 "external":[
-{"from":"golthur-orod/ciudad-goblins/rooms/entrada-0234","dir":"north","area":"golthur-orod/estepa/rooms","kind":"area","label":"Estepa de Aleb-Sul","to":"goblin-0134"},
-{"from":"golthur-orod/ciudad-goblins/rooms/entrada-0235","dir":"north","area":"golthur-orod/estepa/rooms","kind":"area","label":"Estepa de Aleb-Sul","to":"goblin-0135"},
-{"from":"golthur-orod/ciudad-goblins/rooms/entrada-0731","dir":"west","area":"golthur-orod/estepa/rooms","kind":"area","label":"Estepa de Aleb-Sul","to":"goblin-0730"},
-{"from":"golthur-orod/ciudad-goblins/rooms/entrada-0831","dir":"west","area":"golthur-orod/estepa/rooms","kind":"area","label":"Estepa de Aleb-Sul","to":"goblin-0830"},
-{"from":"golthur-orod/ciudad-goblins/rooms/entrada-1334","dir":"south","area":"golthur-orod/estepa/rooms","kind":"area","label":"Estepa de Aleb-Sul","to":"goblin-1434"},
-{"from":"golthur-orod/ciudad-goblins/rooms/entrada-1335","dir":"south","area":"golthur-orod/estepa/rooms","kind":"area","label":"Estepa de Aleb-Sul","to":"goblin-1435"}
+{"from":"golthur-orod/ciudad-goblins/rooms/entrada-0234","dir":"north","area":"golthur-orod/estepa/rooms","kind":"area","label":"Aleb-Sul","to":"goblin-0134"},
+{"from":"golthur-orod/ciudad-goblins/rooms/entrada-0235","dir":"north","area":"golthur-orod/estepa/rooms","kind":"area","label":"Aleb-Sul","to":"goblin-0135"},
+{"from":"golthur-orod/ciudad-goblins/rooms/entrada-0731","dir":"west","area":"golthur-orod/estepa/rooms","kind":"area","label":"Aleb-Sul","to":"goblin-0730"},
+{"from":"golthur-orod/ciudad-goblins/rooms/entrada-0831","dir":"west","area":"golthur-orod/estepa/rooms","kind":"area","label":"Aleb-Sul","to":"goblin-0830"},
+{"from":"golthur-orod/ciudad-goblins/rooms/entrada-1334","dir":"south","area":"golthur-orod/estepa/rooms","kind":"area","label":"Aleb-Sul","to":"goblin-1434"},
+{"from":"golthur-orod/ciudad-goblins/rooms/entrada-1335","dir":"south","area":"golthur-orod/estepa/rooms","kind":"area","label":"Aleb-Sul","to":"goblin-1435"}
 ]}

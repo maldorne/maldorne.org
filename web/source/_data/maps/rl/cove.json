@@ -1,4 +1,4 @@
-{"format":"mapper/1","game":"rl-aeternum","area":"cove","name":"Cove","generated":"2026-11-21",
+{"format":"mapper/1","game":"rl-aeternum","area":"cove","name":"Cove","generated":"2026-12-05",
 "areas":[
 {"id":"cove/bosque-sombrio/rooms","name":"Bosque Sombrío de Cove","parent":"cove/selva/rooms"},
 {"id":"cove/camino-negro/rooms","name":"camino-negro","parent":"cove/selva/rooms"},

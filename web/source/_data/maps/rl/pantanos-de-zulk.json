@@ -1,4 +1,4 @@
-{"format":"mapper/1","game":"rl-aeternum","area":"pantanos-de-zulk","name":"Pantanos de Zulk","generated":"2026-11-21",
+{"format":"mapper/1","game":"rl-aeternum","area":"pantanos-de-zulk","name":"Pantanos de Zulk","generated":"2026-12-05",
 "areas":[
 {"id":"zulk/belezsk/rooms","name":"Belezsk","parent":""},
 {"id":"zulk/camino-belezsk/rooms","name":"camino-belezsk","parent":""},
@@ -883,8 +883,8 @@
 {"from":"zulk/pantano/rooms/pantano-grimoszk-001","dir":"east","area":"zulk/grimoszk/rooms","kind":"area","label":"Grimoszk","to":"puerta-oeste"},
 {"from":"zulk/pantano/rooms/pantano-grimoszk-026","dir":"southwest","area":"keol/marisma-este/rooms","kind":"area","label":"Marismas de Keol","to":"marisma-este-18"},
 {"from":"zulk/pantano/rooms/pantano-grimoszk-029","dir":"west","area":"keol/marisma-este/rooms","kind":"area","label":"Marismas de Keol","to":"marisma-este-18"},
-{"from":"zulk/pantano/rooms/pantano-pp-028","dir":"north","area":"zulk/senda-montana/rooms","kind":"area","label":"El Colmillo de Zulk","to":"senda-36"},
+{"from":"zulk/pantano/rooms/pantano-pp-028","dir":"north","area":"zulk/senda-montana/rooms","kind":"area","label":"Bosque de Zulk","to":"senda-36"},
 {"from":"zulk/pantano/rooms/pantano-pp-087","dir":"northwest","area":"zulk/sendas/rooms","kind":"area","label":"Bosque de Zulk","to":"senda-65"},
-{"from":"zulk/pantano/rooms/pantano-pp-101","dir":"east","area":"zulk/costa/rooms","kind":"area","label":"Costa de Zulk","to":"playa-zulk-001"},
+{"from":"zulk/pantano/rooms/pantano-pp-101","dir":"east","area":"zulk/costa/rooms","kind":"area","label":"Takome","to":"playa-zulk-001"},
 {"from":"zulk/pantano/rooms/pantano-pp-187","dir":"south","area":"zulk/quath-shui/rooms","kind":"area","label":"Quath-Shui","to":"pasarela"}
 ]}
