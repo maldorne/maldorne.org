@@ -1,4 +1,4 @@
-{"format":"mapper/1","game":"rl-aeternum","area":"golthur-orod","name":"Golthur-Orod","generated":"2026-12-05",
+{"format":"mapper/1","game":"rl-aeternum","area":"golthur-orod","name":"Golthur-Orod","generated":"2026-12-06",
 "areas":[
 {"id":"golthur-orod/bosque/rooms","name":"Bosque de Golthur","parent":""},
 {"id":"golthur-orod/camino/rooms","name":"Camino a Golthur-Orod","parent":""},
@@ -14,7 +14,8 @@
 {"id":"golthur-orod/subnivel-2/infierno/rooms","name":"Golthur-Orod: Infierno","parent":""},
 {"id":"golthur-orod/subnivel-2/rio/rooms","name":"Golthur-Orod: Río Subterráneo","parent":""},
 {"id":"golthur-orod/subnivel-2/shaman/rooms","name":"Golthur-Orod: Gruta de los Shamanes","parent":""},
-{"id":"golthur-orod/subnivel-2/tuneles/rooms","name":"Golthur-Orod: Túneles de Excavación","parent":""}
+{"id":"golthur-orod/subnivel-2/tuneles/rooms","name":"Golthur-Orod: Túneles de Excavación","parent":""},
+{"id":"golthur-orod/templo-perdido/rooms","name":"Templo Perdido","parent":""}
 ],
 "levels":[-6,-5,-4,-3,-2,-1,0,1,2,3,4],
 "locations":[
@@ -206,7 +207,7 @@
 {"id":"golthur-orod/bosque/rooms/b-186","name":"Bosque de Golthur: Zona frondosa del bosque","area":"golthur-orod/bosque/rooms","x":59,"y":313,"z":0,"zone":"57e704ae","exits":[{"dir":"east","to":"golthur-orod/bosque/rooms/b-185"},{"dir":"north","to":"golthur-orod/bosque/rooms/b-198"},{"dir":"northeast","to":"golthur-orod/bosque/rooms/b-197"},{"dir":"southeast","to":"golthur-orod/bosque/rooms/b-174"},{"dir":"west","to":"golthur-orod/bosque/rooms/b-187"}]},
 {"id":"golthur-orod/bosque/rooms/b-187","name":"Bosque de Golthur","area":"golthur-orod/bosque/rooms","x":58,"y":313,"z":0,"zone":"57e704ae","exits":[{"dir":"east","to":"golthur-orod/bosque/rooms/b-186"},{"dir":"north","to":"golthur-orod/bosque/rooms/b-199"},{"dir":"northeast","to":"golthur-orod/bosque/rooms/b-198"},{"dir":"west","to":"golthur-orod/bosque/rooms/b-188"}]},
 {"id":"golthur-orod/bosque/rooms/b-188","name":"Bosque de Golthur","area":"golthur-orod/bosque/rooms","x":57,"y":313,"z":0,"zone":"57e704ae","exits":[{"dir":"east","to":"golthur-orod/bosque/rooms/b-187"},{"dir":"north","to":"golthur-orod/bosque/rooms/b-200"},{"dir":"southwest","to":"golthur-orod/bosque/rooms/b-178"}]},
-{"id":"golthur-orod/bosque/rooms/b-189","name":"Bosque de Golthur: Zona frondosa del bosque","area":"golthur-orod/bosque/rooms","x":56,"y":313,"z":0,"zone":"57e704ae","exits":[{"dir":"north","to":"golthur-orod/bosque/rooms/b-201"},{"dir":"south","to":"golthur-orod/bosque/rooms/b-178"}]},
+{"id":"golthur-orod/bosque/rooms/b-189","name":"Bosque de Golthur: Zona frondosa del bosque","area":"golthur-orod/bosque/rooms","x":56,"y":313,"z":0,"zone":"57e704ae","exits":[{"dir":"north","to":"golthur-orod/bosque/rooms/b-201"},{"dir":"south","to":"golthur-orod/bosque/rooms/b-178"},{"dir":"west","to":"golthur-orod/templo-perdido/rooms/templo"}]},
 {"id":"golthur-orod/bosque/rooms/b-190","name":"Bosque de Golthur: Zona frondosa del bosque","area":"golthur-orod/bosque/rooms","x":83,"y":314,"z":0,"zone":"57e704ae","exits":[{"dir":"southwest","to":"golthur-orod/bosque/rooms/b-179"},{"dir":"west","to":"golthur-orod/bosque/rooms/b-191"}]},
 {"id":"golthur-orod/bosque/rooms/b-191","name":"Bosque de Golthur: Espesura del bosque","area":"golthur-orod/bosque/rooms","x":82,"y":314,"z":0,"zone":"57e704ae","exits":[{"dir":"east","to":"golthur-orod/bosque/rooms/b-190"}]},
 {"id":"golthur-orod/bosque/rooms/b-192","name":"Bosque de Golthur","area":"golthur-orod/bosque/rooms","x":81,"y":314,"z":0,"zone":"57e704ae","exits":[{"dir":"north","to":"golthur-orod/bosque/rooms/b-204"},{"dir":"south","to":"golthur-orod/bosque/rooms/b-180"},{"dir":"west","to":"golthur-orod/bosque/rooms/b-193"}]},
@@ -466,7 +467,7 @@
 {"id":"golthur-orod/nivel-1/rooms/l-56","name":"Cuevas de nueva creación","area":"golthur-orod/nivel-1/rooms","x":66,"y":319,"z":0,"zone":"9fd01d7f","exits":[{"dir":"southeast","to":"golthur-orod/nivel-1/rooms/l-38"},{"dir":"west","to":"golthur-orod/nivel-1/rooms/l-57"}]},
 {"id":"golthur-orod/nivel-1/rooms/l-57","name":"Cuevas de nueva creación","area":"golthur-orod/nivel-1/rooms","x":65,"y":319,"z":0,"zone":"9fd01d7f","exits":[{"dir":"east","to":"golthur-orod/nivel-1/rooms/l-56"}]},
 {"id":"golthur-orod/nivel-1/rooms/l-65","name":"Oficina de correos de Golthur","area":"golthur-orod/nivel-1/rooms","x":67,"y":316,"z":0,"zone":"","exits":[{"dir":"south","to":"golthur-orod/nivel-1/rooms/l-20"}]},
-{"id":"golthur-orod/nivel-1/rooms/puerta-norte","name":"Puerta norte de Golthur-Orod.","area":"golthur-orod/nivel-1/rooms","x":71,"y":325,"z":0,"zone":"","exits":[{"dir":"north","to":"golthur-orod/nivel-1/rooms/entrada-norte"},{"dir":"south","to":"golthur-orod/nivel-1/rooms/a-07"}]},
+{"id":"golthur-orod/nivel-1/rooms/puerta-norte","name":"Puerta norte de Golthur-Orod","area":"golthur-orod/nivel-1/rooms","x":71,"y":325,"z":0,"zone":"","exits":[{"dir":"north","to":"golthur-orod/nivel-1/rooms/entrada-norte"},{"dir":"south","to":"golthur-orod/nivel-1/rooms/a-07"}]},
 {"id":"golthur-orod/nivel-1/rooms/sala-guerra","name":"Estancias de la Guerra","area":"golthur-orod/nivel-1/rooms","x":70,"y":316,"z":-1,"zone":"","exits":[{"dir":"up","to":"golthur-orod/nivel-1/rooms/l-24"}]},
 {"id":"golthur-orod/nivel-2/rooms/l-01","name":"Golthur Orod - Nivel Dos: Pasillo Principal","area":"golthur-orod/nivel-2/rooms","x":74,"y":315,"z":2,"zone":"06d94cc5","exits":[{"dir":"down","to":"golthur-orod/nivel-2/rooms/l-31"},{"dir":"north","to":"golthur-orod/nivel-2/rooms/l-02"}]},
 {"id":"golthur-orod/nivel-2/rooms/l-02","name":"Golthur Orod - Nivel Dos: Pasillo Principal","area":"golthur-orod/nivel-2/rooms","x":74,"y":316,"z":2,"zone":"06d94cc5","exits":[{"dir":"east","to":"golthur-orod/nivel-2/rooms/l-03"},{"dir":"south","to":"golthur-orod/nivel-2/rooms/l-01"}]},
@@ -958,10 +959,14 @@
 {"id":"golthur-orod/subnivel-2/tuneles/rooms/tun-57","name":"Túnel","area":"golthur-orod/subnivel-2/tuneles/rooms","x":79,"y":337,"z":-2,"zone":"d88825ed","exits":[{"dir":"northwest","to":"golthur-orod/subnivel-2/tuneles/rooms/tun-60"},{"dir":"southwest","to":"golthur-orod/subnivel-2/tuneles/rooms/tun-53"}]},
 {"id":"golthur-orod/subnivel-2/tuneles/rooms/tun-58","name":"Final del túnel","area":"golthur-orod/subnivel-2/tuneles/rooms","x":80,"y":337,"z":-2,"zone":"d88825ed","exits":[{"dir":"southwest","to":"golthur-orod/subnivel-2/tuneles/rooms/tun-54"}]},
 {"id":"golthur-orod/subnivel-2/tuneles/rooms/tun-59","name":"Cuevas","area":"golthur-orod/subnivel-2/tuneles/rooms","x":77,"y":338,"z":-2,"zone":"d88825ed","exits":[{"dir":"south","to":"golthur-orod/subnivel-2/tuneles/rooms/tun-56"}]},
-{"id":"golthur-orod/subnivel-2/tuneles/rooms/tun-60","name":"Final del túnel","area":"golthur-orod/subnivel-2/tuneles/rooms","x":78,"y":338,"z":-2,"zone":"d88825ed","exits":[{"dir":"southeast","to":"golthur-orod/subnivel-2/tuneles/rooms/tun-57"}]}
+{"id":"golthur-orod/subnivel-2/tuneles/rooms/tun-60","name":"Final del túnel","area":"golthur-orod/subnivel-2/tuneles/rooms","x":78,"y":338,"z":-2,"zone":"d88825ed","exits":[{"dir":"southeast","to":"golthur-orod/subnivel-2/tuneles/rooms/tun-57"}]},
+{"id":"golthur-orod/templo-perdido/rooms/altar","name":"Altar Perdido en el bosque","area":"golthur-orod/templo-perdido/rooms","x":53,"y":313,"z":0,"zone":"0209f714","exits":[{"dir":"east","to":"golthur-orod/templo-perdido/rooms/templo-01"}]},
+{"id":"golthur-orod/templo-perdido/rooms/templo","name":"Templo Perdido en el bosque","area":"golthur-orod/templo-perdido/rooms","x":55,"y":313,"z":0,"zone":"0209f714","exits":[{"dir":"east","to":"golthur-orod/bosque/rooms/b-189"},{"dir":"northwest","to":"golthur-orod/templo-perdido/rooms/templo-02"},{"dir":"southwest","to":"golthur-orod/templo-perdido/rooms/templo-03"},{"dir":"west","to":"golthur-orod/templo-perdido/rooms/templo-01"}]},
+{"id":"golthur-orod/templo-perdido/rooms/templo-01","name":"Templo Perdido en el bosque","area":"golthur-orod/templo-perdido/rooms","x":54,"y":313,"z":0,"zone":"0209f714","exits":[{"dir":"east","to":"golthur-orod/templo-perdido/rooms/templo"},{"dir":"north","to":"golthur-orod/templo-perdido/rooms/templo-02"},{"dir":"south","to":"golthur-orod/templo-perdido/rooms/templo-03"},{"dir":"west","to":"golthur-orod/templo-perdido/rooms/altar"}]},
+{"id":"golthur-orod/templo-perdido/rooms/templo-02","name":"Templo Perdido en el bosque","area":"golthur-orod/templo-perdido/rooms","x":54,"y":314,"z":0,"zone":"0209f714","exits":[{"dir":"south","to":"golthur-orod/templo-perdido/rooms/templo-01"},{"dir":"southeast","to":"golthur-orod/templo-perdido/rooms/templo"}]},
+{"id":"golthur-orod/templo-perdido/rooms/templo-03","name":"Templo Perdido en el bosque","area":"golthur-orod/templo-perdido/rooms","x":54,"y":312,"z":0,"zone":"0209f714","exits":[{"dir":"north","to":"golthur-orod/templo-perdido/rooms/templo-01"},{"dir":"northeast","to":"golthur-orod/templo-perdido/rooms/templo"}]}
 ],
 "external":[
-{"from":"golthur-orod/bosque/rooms/b-189","dir":"west","area":"golthur-orod/templo-perdido/rooms","kind":"area","label":"Templo Perdido","to":"templo"},
 {"from":"golthur-orod/camino/rooms/camino-golthur-00","dir":"south","area":"celiath/cercanias/rooms","kind":"area","label":"Celiath","to":"ladera-15"},
 {"from":"golthur-orod/camino/rooms/camino-golthur-50","dir":"east","area":"manthor/camino/rooms","kind":"area","label":"Manthor","to":"camino-34"},
 {"from":"golthur-orod/grieta/rooms/sendero-19","dir":"west","area":"galador/tunel/rooms","kind":"area","label":"Galador","to":"tunel-68"},

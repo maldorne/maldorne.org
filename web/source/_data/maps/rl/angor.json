@@ -1,4 +1,4 @@
-{"format":"mapper/1","game":"rl-aeternum","area":"angor","name":"Angor","generated":"2026-12-05",
+{"format":"mapper/1","game":"rl-aeternum","area":"angor","name":"Angor","generated":"2026-12-06",
 "areas":[
 {"id":"angor/acantilado/cementerio/rooms","name":"Cementerio de Angor","parent":"angor/ciudad/rooms"},
 {"id":"angor/acantilado/criptas/rooms","name":"Criptas de Angor","parent":"angor/ciudad/rooms"},

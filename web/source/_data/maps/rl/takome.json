@@ -1,4 +1,4 @@
-{"format":"mapper/1","game":"rl-aeternum","area":"takome","name":"Takome","generated":"2026-12-02",
+{"format":"mapper/1","game":"rl-aeternum","area":"takome","name":"Takome","generated":"2026-12-06",
 "areas":[
 {"id":"eskibel/camino-dendara/rooms","name":"camino-dendara","parent":"eskibel/pueblo/rooms"},
 {"id":"eskibel/pueblo/rooms","name":"Eskibel","parent":"takome/ciudad/edificio/rooms"},
@@ -2538,5 +2538,6 @@
 {"from":"takome/senda/rooms/camino-orgoth-01","dir":"west","area":"orgoth/bosque/rooms","kind":"area","label":"Bosque de Orgoth","to":"155"},
 {"from":"takome/senda/rooms/camino-posada-01","dir":"southeast","area":"guilds/bards/takome/rooms","kind":"guild","label":"","to":"posada"},
 {"from":"takome/thorin/entrada/rooms/entrada-02","dir":"west","area":"dendara/camino-oeste-thorin/rooms","kind":"area","label":"Dendara","to":"camino-139"},
+{"from":"zulk/costa/rooms/acantilado-takome-47","dir":"down","area":"bendorf/cueva-oso/rooms","kind":"area","label":"Bendorf","to":"salida-11"},
 {"from":"zulk/costa/rooms/playa-zulk-001","dir":"west","area":"zulk/pantano/rooms","kind":"area","label":"Pantanos de Zulk","to":"pantano-pp-101"}
 ]}
