@@ -1,4 +1,4 @@
-{"format":"mapper/1","game":"rl-aeternum","area":"khozmar","name":"Khozmar","generated":"2026-12-06",
+{"format":"mapper/1","game":"rl-aeternum","area":"khozmar","name":"Khozmar","generated":"2026-12-13",
 "areas":[
 {"id":"khozmar/acceso/rooms","name":"acceso","parent":"khozmar/bosque/rooms"},
 {"id":"khozmar/bosque/rooms","name":"Khozmar","parent":""},

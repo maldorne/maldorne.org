@@ -1,4 +1,4 @@
-{"format":"mapper/1","game":"rl-aeternum","area":"naduk","name":"Naduk","generated":"2026-11-21",
+{"format":"mapper/1","game":"rl-aeternum","area":"naduk","name":"Naduk","generated":"2026-12-13",
 "areas":[
 {"id":"anduin/naduk/rooms","name":"naduk","parent":""},
 {"id":"anduin/tributary/rooms","name":"tributary","parent":""},
@@ -15,7 +15,7 @@
 "locations":[
 {"id":"anduin/naduk/rooms/river-13","name":"El río Anduin","area":"anduin/naduk/rooms","x":12,"y":32,"z":0,"zone":"ac23e22e","exits":[{"dir":"southwest","to":"anduin/naduk/rooms/river-14"}]},
 {"id":"anduin/naduk/rooms/river-14","name":"El río Anduin","area":"anduin/naduk/rooms","x":11,"y":31,"z":0,"zone":"ac23e22e","exits":[{"dir":"northeast","to":"anduin/naduk/rooms/river-13"},{"dir":"south","to":"anduin/naduk/rooms/river-15"}]},
-{"id":"anduin/naduk/rooms/river-15","name":"El río Anduin","area":"anduin/naduk/rooms","x":11,"y":30,"z":0,"zone":"ac23e22e","exits":[{"dir":"north","to":"anduin/naduk/rooms/river-14"},{"dir":"south","to":"anduin/naduk/rooms/river-16"}]},
+{"id":"anduin/naduk/rooms/river-15","name":"El Puente Nuevo","area":"anduin/naduk/rooms","x":11,"y":30,"z":0,"zone":"ac23e22e","exits":[{"dir":"north","to":"anduin/naduk/rooms/river-14"},{"dir":"south","to":"anduin/naduk/rooms/river-16"}]},
 {"id":"anduin/naduk/rooms/river-16","name":"El río Anduin","area":"anduin/naduk/rooms","x":11,"y":29,"z":0,"zone":"ac23e22e","exits":[{"dir":"north","to":"anduin/naduk/rooms/river-15"},{"dir":"southeast","to":"anduin/naduk/rooms/river-17"}]},
 {"id":"anduin/naduk/rooms/river-17","name":"El río Anduin","area":"anduin/naduk/rooms","x":12,"y":28,"z":0,"zone":"ac23e22e","exits":[{"dir":"northwest","to":"anduin/naduk/rooms/river-16"},{"dir":"south","to":"anduin/naduk/rooms/river-18"}]},
 {"id":"anduin/naduk/rooms/river-18","name":"El río Anduin","area":"anduin/naduk/rooms","x":12,"y":27,"z":0,"zone":"ac23e22e","exits":[{"dir":"north","to":"anduin/naduk/rooms/river-17"},{"dir":"southwest","to":"anduin/naduk/rooms/river-19"}]},
@@ -414,6 +414,8 @@
 ],
 "external":[
 {"from":"anduin/naduk/rooms/river-13","dir":"north","area":"orgoth/bosque/rooms","kind":"area","label":"Bosque de Orgoth","to":"river-12"},
+{"from":"anduin/naduk/rooms/river-15","dir":"east","area":"takome/puente-nuevo/rooms","kind":"area","label":"Takome","to":"puente-nuevo-07"},
+{"from":"anduin/naduk/rooms/river-15","dir":"west","area":"takome/puente-nuevo/rooms","kind":"area","label":"Takome","to":"puente-nuevo-06"},
 {"from":"anduin/naduk/rooms/river-55","dir":"east","area":"anduin/zulk/rooms","kind":"area","label":"Bosque de Zulk","to":"river-56"},
 {"from":"naduk/road/rooms/n30","dir":"north","area":"orgoth/bosque/rooms","kind":"area","label":"Bosque de Orgoth","to":"83"},
 {"from":"naduk/rooms/P02","dir":"north","area":"jobs/hunter/naduk/rooms","kind":"job","label":"Cazador","to":"garden"},

@@ -1,4 +1,4 @@
-{"format":"mapper/1","game":"rl-aeternum","area":"kattak","name":"Kattak","generated":"2026-12-06",
+{"format":"mapper/1","game":"rl-aeternum","area":"kattak","name":"Kattak","generated":"2026-12-13",
 "areas":[
 {"id":"bosque-moribundo/rooms","name":"Bosque Moribundo","parent":"kattak/via-nova-norte/rooms"},
 {"id":"kattak/alrededores/rooms","name":"Alrededores de Kattak","parent":"kattak/ciudad/rooms"},

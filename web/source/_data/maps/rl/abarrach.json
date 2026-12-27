@@ -1,4 +1,4 @@
-{"format":"mapper/1","game":"rl-aeternum","area":"abarrach","name":"Abarrach","generated":"2026-12-06",
+{"format":"mapper/1","game":"rl-aeternum","area":"abarrach","name":"Abarrach","generated":"2026-12-13",
 "areas":[
 {"id":"abarrach/camino-costa/rooms","name":"camino-costa","parent":"abarrach/ciudad/rooms"},
 {"id":"abarrach/camino-norte/rooms","name":"camino-norte","parent":"abarrach/ciudad/rooms"},

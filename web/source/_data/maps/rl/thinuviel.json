@@ -1,4 +1,4 @@
-{"format":"mapper/1","game":"rl-aeternum","area":"thinuviel","name":"Thinuviel","generated":"2026-12-06",
+{"format":"mapper/1","game":"rl-aeternum","area":"thinuviel","name":"Thinuviel","generated":"2026-12-13",
 "areas":[
 {"id":"elvanor/afluente/rooms","name":"afluente","parent":""},
 {"id":"elvanor/thinuviel/rooms","name":"thinuviel","parent":""},
@@ -1419,13 +1419,13 @@
 {"id":"thinuviel/senda/rooms/senda-23","name":"Senda Antigua","area":"thinuviel/senda/rooms","x":-338,"y":66,"z":1,"zone":"0b7d9a0f","exits":[{"dir":"down","to":"thinuviel/senda/rooms/orilla-rio"},{"dir":"north","to":"thinuviel/senda/rooms/senda-22"}]}
 ],
 "external":[
-{"from":"elvanor/afluente/rooms/afluente-42","dir":"west","area":"camino-oeste/rooms","kind":"area","label":"Camino oeste","to":"camino-oeste-26"},
-{"from":"elvanor/afluente/rooms/afluente-43","dir":"east","area":"camino-oeste/rooms","kind":"area","label":"Camino oeste","to":"camino-oeste-26"},
+{"from":"elvanor/afluente/rooms/afluente-42","dir":"west","area":"camino-oeste/rooms","kind":"area","label":"Dendara","to":"camino-oeste-26"},
+{"from":"elvanor/afluente/rooms/afluente-43","dir":"east","area":"camino-oeste/rooms","kind":"area","label":"Dendara","to":"camino-oeste-26"},
 {"from":"elvanor/afluente/rooms/afluente-78","dir":"west","area":"elvanor/bajo-khementari/rooms","kind":"area","label":"Khementari","to":"bajo-khementari-065"},
 {"from":"elvanor/thinuviel/rooms/thinuviel-001","dir":"northeast","area":"elvanor/alto/rooms","kind":"area","label":"Erfalas","to":"alto-049"},
 {"from":"elvanor/thinuviel/rooms/thinuviel-126","dir":"west","area":"elvanor/bajo-khementari/rooms","kind":"area","label":"Khementari","to":"bajo-khementari-001"},
 {"from":"thinuviel/bosque/rooms/sendero-perdido","dir":"west","area":"khementari/enlace-este/rooms","kind":"area","label":"Khementari","to":"enlace-este-01"},
 {"from":"thinuviel/ruta-ascension/rooms/ruta-ascension-042","dir":"north","area":"elhorien/camino/rooms","kind":"area","label":"Elhorien","to":"camino-73"},
 {"from":"thinuviel/ruta-ascension/rooms/ruta-ascension-152","dir":"east","area":"bosque-del-olvido/rooms","kind":"area","label":"Dendara","to":"ladera-01"},
-{"from":"thinuviel/senda/rooms/orilla-rio","dir":"south","area":"camino-oeste/rooms","kind":"area","label":"Camino oeste","to":"camino-oeste-26"}
+{"from":"thinuviel/senda/rooms/orilla-rio","dir":"south","area":"camino-oeste/rooms","kind":"area","label":"Dendara","to":"camino-oeste-26"}
 ]}

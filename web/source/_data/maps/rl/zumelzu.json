@@ -1,4 +1,4 @@
-{"format":"mapper/1","game":"rl-aeternum","area":"zumelzu","name":"Zumelzu","generated":"2026-11-20",
+{"format":"mapper/1","game":"rl-aeternum","area":"zumelzu","name":"Zumelzu","generated":"2026-12-13",
 "areas":[
 {"id":"zumelzu/ciudad/rooms","name":"Zumelzu","parent":""},
 {"id":"zumelzu/playas/rooms","name":"Playas de Zumelzu","parent":""},

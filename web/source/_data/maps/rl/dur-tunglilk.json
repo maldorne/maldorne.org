@@ -1,4 +1,4 @@
-{"format":"mapper/1","game":"rl-aeternum","area":"dur-tunglilk","name":"Dur-Tunglilk","generated":"2026-12-06",
+{"format":"mapper/1","game":"rl-aeternum","area":"dur-tunglilk","name":"Dur-Tunglilk","generated":"2026-12-13",
 "areas":[
 {"id":"pico-eterno/dur-tunglilk/bajos-fondos/rooms","name":"Bajos Fondos de Dur-Tunglilk","parent":"pico-eterno/dur-tunglilk/rooms"},
 {"id":"pico-eterno/dur-tunglilk/cuerno-roto/rooms","name":"cuerno-roto","parent":"pico-eterno/dur-tunglilk/rooms"},

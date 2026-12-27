@@ -1,4 +1,4 @@
-{"format":"mapper/1","game":"rl-aeternum","area":"istgrim","name":"Istgrim","generated":"2026-12-06",
+{"format":"mapper/1","game":"rl-aeternum","area":"istgrim","name":"Istgrim","generated":"2026-12-13",
 "areas":[
 {"id":"istgrim/acceso/rooms","name":"acceso","parent":"istgrim/campamento/rooms"},
 {"id":"istgrim/camino-campamento/rooms","name":"Túneles hacia Dur-Istgrim","parent":"istgrim/campamento/rooms"},
@@ -217,7 +217,7 @@
 {"id":"istgrim/camino-lago/rooms/campamento-07","name":"Túneles hacia el Campamento","area":"istgrim/camino-lago/rooms","x":-75,"y":208,"z":-3,"zone":"bb99a8cb","exits":[{"dir":"northeast","to":"istgrim/camino-lago/rooms/campamento-09"},{"dir":"south","to":"istgrim/camino-lago/rooms/campamento-06"}]},
 {"id":"istgrim/camino-lago/rooms/campamento-08","name":"Túneles hacia el Campamento","area":"istgrim/camino-lago/rooms","x":-73,"y":209,"z":-3,"zone":"bb99a8cb","exits":[{"dir":"east","to":"istgrim/campamento/rooms/puertas-12"},{"dir":"west","to":"istgrim/camino-lago/rooms/campamento-09"}]},
 {"id":"istgrim/camino-lago/rooms/campamento-09","name":"Túneles hacia el Campamento","area":"istgrim/camino-lago/rooms","x":-74,"y":209,"z":-3,"zone":"bb99a8cb","exits":[{"dir":"east","to":"istgrim/camino-lago/rooms/campamento-08"},{"dir":"southwest","to":"istgrim/camino-lago/rooms/campamento-07"}]},
-{"id":"istgrim/camino-lago/rooms/cavernas-00","name":"Caverna de los Verdes","area":"istgrim/camino-lago/rooms","x":-78,"y":190,"z":-4,"zone":"bb99a8cb","exits":[{"dir":"northeast","to":"istgrim/camino-lago/rooms/cavernas-01"}]},
+{"id":"istgrim/camino-lago/rooms/cavernas-00","name":"Caverna de los Verdes","area":"istgrim/camino-lago/rooms","x":-78,"y":190,"z":-4,"zone":"bb99a8cb","exits":[{"dir":"northeast","to":"istgrim/camino-lago/rooms/cavernas-01"},{"dir":"south","to":"istgrim/camino-lago/rooms/camino-lago-52"}]},
 {"id":"istgrim/camino-lago/rooms/cavernas-01","name":"Caverna de los Verdes","area":"istgrim/camino-lago/rooms","x":-77,"y":191,"z":-4,"zone":"bb99a8cb","exits":[{"dir":"northeast","to":"istgrim/camino-lago/rooms/cavernas-02"},{"dir":"southwest","to":"istgrim/camino-lago/rooms/cavernas-00"}]},
 {"id":"istgrim/camino-lago/rooms/cavernas-02","name":"Caverna de los Verdes","area":"istgrim/camino-lago/rooms","x":-76,"y":192,"z":-4,"zone":"bb99a8cb","exits":[{"dir":"north","to":"istgrim/camino-lago/rooms/cavernas-03"},{"dir":"southwest","to":"istgrim/camino-lago/rooms/cavernas-01"}]},
 {"id":"istgrim/camino-lago/rooms/cavernas-03","name":"Caverna de los Verdes","area":"istgrim/camino-lago/rooms","x":-76,"y":193,"z":-4,"zone":"bb99a8cb","exits":[{"dir":"northwest","to":"istgrim/camino-lago/rooms/cavernas-04"},{"dir":"south","to":"istgrim/camino-lago/rooms/cavernas-02"}]},
@@ -275,7 +275,7 @@
 {"id":"istgrim/campamento/rooms/campamento-51","name":"Dur-Istgrim: Corredor Sur","area":"istgrim/campamento/rooms","x":-71,"y":202,"z":-2,"zone":"48ac36fe","exits":[{"dir":"east","to":"istgrim/campamento/rooms/campamento-52"},{"dir":"west","to":"istgrim/campamento/rooms/campamento-50"}]},
 {"id":"istgrim/campamento/rooms/campamento-52","name":"Dur-Istgrim: Corredor Sur","area":"istgrim/campamento/rooms","x":-70,"y":202,"z":-2,"zone":"48ac36fe","exits":[{"dir":"northeast","to":"istgrim/campamento/rooms/campamento-47"},{"dir":"west","to":"istgrim/campamento/rooms/campamento-51"}]},
 {"id":"istgrim/campamento/rooms/correos-30","name":"Oficina de Correos","area":"istgrim/campamento/rooms","x":-71,"y":206,"z":-2,"zone":"48ac36fe","exits":[{"dir":"west","to":"istgrim/campamento/rooms/campamento-29"}]},
-{"id":"istgrim/campamento/rooms/cueva-gothmog","name":"Cueva de Gothmog","area":"istgrim/campamento/rooms","x":-77,"y":192,"z":-3,"zone":"a9635f0a","exits":[]},
+{"id":"istgrim/campamento/rooms/cueva-gothmog","name":"Cueva de Gothmog","area":"istgrim/campamento/rooms","x":-77,"y":192,"z":-3,"zone":"a9635f0a","exits":[{"dir":"south","to":"istgrim/camino-campamento/rooms/caseta-54"}]},
 {"id":"istgrim/campamento/rooms/perrera-0","name":"Perrera de Istgrim","area":"istgrim/campamento/rooms","x":-75,"y":206,"z":-2,"zone":"88205797","exits":[{"dir":"south","to":"istgrim/campamento/rooms/perrera-3"}]},
 {"id":"istgrim/campamento/rooms/perrera-1","name":"Perrera de Istgrim","area":"istgrim/campamento/rooms","x":-74,"y":206,"z":-2,"zone":"88205797","exits":[{"dir":"north","to":"istgrim/campamento/rooms/campamento-20"},{"dir":"south","to":"istgrim/campamento/rooms/perrera-4"}]},
 {"id":"istgrim/campamento/rooms/perrera-2","name":"Perrera de Istgrim","area":"istgrim/campamento/rooms","x":-73,"y":206,"z":-2,"zone":"88205797","exits":[{"dir":"south","to":"istgrim/campamento/rooms/perrera-5"}]},
