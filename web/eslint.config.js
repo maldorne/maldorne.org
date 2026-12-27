@@ -20,7 +20,7 @@ export default [
       '**/*.min.js',
       '**/fontawesome/*',
       // maps written by the mud and copied by maps:sync
-      'source/_data/maps/',
+      'source/docs/*/_maps/',
     ],
   },
   // general defaults

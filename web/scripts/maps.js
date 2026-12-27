@@ -1,12 +1,14 @@
-// Generates the public map viewer from the map files in source/_data/maps/<slug>/*.json
-// (formats mapper/1 and worldmap/1, copied there by `npm run maps:sync`):
+// Generates the public map viewer from the map files each game keeps in its docs
+// submodule, at source/docs/<slug>/_maps/*.json (formats mapper/1 and worldmap/1, copied
+// there by `npm run maps:sync`), next to a config.json with the game title:
 //   /maps/                        games that have maps
 //   /maps/<slug>/                 maps of one game
 //   /maps/<slug>/<map>/           the viewer
 //   /maps/<slug>/<map>/map.json   the map, fetched by the viewer
 //   /maps/<slug>/world/           the world map viewer
 //   /maps/<slug>/world/<z>.json   one level of the world map, fetched by the viewer
-const { readFileSync } = require('node:fs');
+// The folder starts with _ so hexo neither renders nor copies it.
+const { existsSync, readdirSync, readFileSync } = require('node:fs');
 const { join } = require('node:path');
 const { createHash } = require('node:crypto');
 
@@ -14,37 +16,43 @@ const FORMAT = 'mapper/1';
 const WORLD_FORMAT = 'worldmap/1';
 const PREVIEW_ROWS = 24;
 const PREVIEW_COLUMNS = 64;
+const CONFIG = 'config.json';
 
-const readConfig = () => {
-  try {
-    return JSON.parse(readFileSync(join(hexo.base_dir, 'maps.config.json'), 'utf8'));
-  } catch {
-    return {};
-  }
-};
+const readJson = (file) => JSON.parse(readFileSync(file, 'utf8'));
 
-// { games: { slug: { file: mapData } }, worlds: { slug: [level] } } from hexo's data box
-// (keys look like maps/<slug>/<file>)
-const collect = (data) => {
+// { games: { slug: { file: mapData } }, worlds: { slug: [level] }, config: { slug: {...} } }
+// from source/docs/<slug>/_maps/
+const collect = () => {
+  const docs = join(hexo.source_dir, 'docs');
   const games = {};
   const worlds = {};
-  Object.keys(data).forEach((key) => {
-    const parts = key.split('/');
-    if (parts.length !== 3 || parts[0] !== 'maps') return;
-    const map = data[key];
-    if (map && map.format === WORLD_FORMAT) {
-      worlds[parts[1]] = worlds[parts[1]] || [];
-      worlds[parts[1]].push(map);
-      return;
-    }
-    if (!map || map.format !== FORMAT) {
-      hexo.log.warn(`maps: ${key} is not a ${FORMAT} file, skipped`);
-      return;
-    }
-    games[parts[1]] = games[parts[1]] || {};
-    games[parts[1]][parts[2]] = map;
+  const config = {};
+  if (!existsSync(docs)) return { games, worlds, config };
+  readdirSync(docs).forEach((slug) => {
+    const dir = join(docs, slug, '_maps');
+    if (!existsSync(dir)) return;
+    readdirSync(dir)
+      .filter((name) => name.endsWith('.json'))
+      .forEach((name) => {
+        const map = readJson(join(dir, name));
+        if (name === CONFIG) {
+          config[slug] = map;
+          return;
+        }
+        if (map && map.format === WORLD_FORMAT) {
+          worlds[slug] = worlds[slug] || [];
+          worlds[slug].push(map);
+          return;
+        }
+        if (!map || map.format !== FORMAT) {
+          hexo.log.warn(`maps: docs/${slug}/_maps/${name} is not a ${FORMAT} file, skipped`);
+          return;
+        }
+        games[slug] = games[slug] || {};
+        games[slug][name.slice(0, -'.json'.length)] = map;
+      });
   });
-  return { games, worlds };
+  return { games, worlds, config };
 };
 
 // area path -> file of the map that holds locations of that area
@@ -143,9 +151,8 @@ const worldRoutes = (slug, title, levels, maps) => {
   return routes;
 };
 
-hexo.extend.generator.register('maps', function (locals) {
-  const config = readConfig();
-  const { games, worlds } = collect(locals.data);
+hexo.extend.generator.register('maps', function () {
+  const { games, worlds, config } = collect();
   const routes = [];
   const gameList = [];
 
